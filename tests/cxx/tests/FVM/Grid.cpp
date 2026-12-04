@@ -527,6 +527,8 @@ bool Grid::Run(bool) {
         success = false;
 
     if (!CheckRadialCoordinateFromOutboardPoint())
+        success = false;
+
     if (!CheckBouncePointAccuracy())
         success = false;
 
