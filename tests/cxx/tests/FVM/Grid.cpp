@@ -444,6 +444,10 @@ bool Grid::CheckRadialCoordinateFromOutboardPoint() {
     }
 
     PrintOK("LUKE files whose r at theta = 0 does not increase are rejected.");
+    return true;
+}
+
+/**
  * The stored bounce points of trapped orbits must solve the mirror
  * condition B(theta_b) (1 - xi0^2) = B_min to the tolerance of
  * FluxSurfaceAverager::FindRoot in theta, independent of the size of
