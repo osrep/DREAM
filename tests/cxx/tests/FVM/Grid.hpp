@@ -16,6 +16,7 @@ namespace DREAMTESTS::FVM {
         bool CheckWrappedTrappedOrbitVolume();
         bool CheckFieldExtremaNearHalfPlaneEdge();
         bool CheckRadialCoordinateFromOutboardPoint();
+        bool CheckBouncePointAccuracy();
 
         virtual bool Run(bool) override;
     };
